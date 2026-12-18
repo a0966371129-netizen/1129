@@ -1,0 +1,33 @@
+<main class="weather-app">
+  <header class="weather-header">
+    <div>
+      <h1 id="city-name">高雄 Kaohsiung</h1>
+      <p id="updated-at" class="muted">載入中...</p>
+    </div>
+    <div class="city-switcher">
+      <button type="button" data-city="高雄" data-lat="22.6273" data-lon="120.3014" class="active">高雄</button>
+      <button type="button" data-city="台北" data-lat="25.0330" data-lon="121.5654">台北</button>
+      <button type="button" data-city="台中" data-lat="24.1477" data-lon="120.6736">台中</button>
+    </div>
+  </header>
+
+  <section class="current-card">
+    <div class="current-main">
+      <span id="weather-icon" class="icon" aria-hidden="true">🌤️</span>
+      <div>
+        <div id="temp-now" class="temp">--°C</div>
+        <div id="weather-desc" class="desc">--</div>
+      </div>
+    </div>
+    <div class="metrics">
+      <div><span>體感</span><strong id="feels-like">--°C</strong></div>
+      <div><span>濕度</span><strong id="humidity">--%</strong></div>
+      <div><span>風速</span><strong id="wind">-- km/h</strong></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">未來 5 天預報</h2>
+    <div id="forecast-grid" class="forecast-grid"></div>
+  </section>
+</main>
